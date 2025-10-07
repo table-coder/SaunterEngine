@@ -6,9 +6,9 @@ try {
 
 
 const MAIN = document.createElement("script");
-const SCRIPTS_LOADED = [];
+let SCRIPTS_LOADED = [];
 MAIN.id = "MAIN";
-MAIN.src = "https://localhost:8000/source/Main.js";
+MAIN.src = vm._ap + "source/Main.js";
 MAIN.onload = () => {
     SCRIPTS_LOADED.push("MAIN");
 };
